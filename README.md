@@ -1,32 +1,29 @@
 
 # 🎮 Stacker X
 
-### We're temporarily offline.
+### 🚧 We're temporarily offline!
 
-Something went wrong, and Stacker X is currently unavailable.
+We're currently experiencing a technical issue, and Stacker X is temporarily unavailable.
 
-Don't worry — we're working to get the game back online as soon as possible!
+**Good news: We're working on a fix!**
 
-## 🚧 What's happening?
-Our website is temporarily down due to maintenance, updates, or unexpected technical issues.
+## ⏱️ Estimated Return: 20–30 Minutes
 
-## 🔧 What we're doing
-- Investigating the issue.
-- Working on a fix.
-- Testing the game to make sure everything works properly.
-- Restoring access as soon as possible.
+Our team is actively working to resolve the issue and get everyone back to stacking as soon as possible.
 
-## ⏳ When will we be back?
-We don't have an exact restoration time yet. Check back soon for updates.
+## 🔧 What's happening?
+We're investigating and fixing a technical issue affecting the website.
 
-## 🚀 Stay tuned
-Thanks for playing Stacker X!
+## 🚀 What's next?
+- Fix the current issue.
+- Test the website.
+- Restore access.
+- Get you back in the game!
 
-We're building something bigger, better, and more addictive.
+## 🔥 Hang tight!
+We appreciate your patience. Stacker X will be back soon!
 
 **STACK HIGH. BEAT YOUR SCORE. REPEAT.**
 
----
-
-© 2026 Stacker X. All rights reserved.
+© 2026 Stacker X
 
